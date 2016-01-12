@@ -6,5 +6,5 @@ While migrating to the GitHub, the license is about to change being more permiss
 | Mike Grant      | OK   |     |         |
 | Forest Bond     | OK   |     |         |
 | David Bronke    | OK   | OK  | OK!     |
-| Simon Forman    | OK   |     |         |
+| Simon Forman    | OK   | OK  | OK      |
 | Mike Mayer      | OK   | OK! |         |
